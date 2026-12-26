@@ -16,6 +16,14 @@
 			modules = [
 				./configuration.nix
 				glimpse.nixosModules.default
+				({ pkgs, ... }: {
+					services.glimpse = {
+						enable = true;
+						package = glimpse.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs (old: {
+							buildInputs = (old.buildInputs or [ ]) ++ [ pkgs.libgit2 ];
+						});
+					};
+				})
 				home-manager.nixosModules.home-manager
 				{
 					home-manager.useGlobalPkgs = true;
