@@ -88,6 +88,11 @@ swapDevices = [
 	git
    ];
 
+fonts.packages = with pkgs; [
+	googlesans-code
+	nerd-fonts.symbols-only
+];
+
   # Nix settings & auto-cleanup
   nix.settings.experimental-features = ["nix-command" "flakes"];
   nix.settings.auto-optimise-store = true;
