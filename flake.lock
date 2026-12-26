@@ -38,6 +38,22 @@
         "type": "github"
       }
     },
+    "mono-icons": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1685974667,
+        "narHash": "sha256-eefqPgo7NkO+wpqCktUcRx5yYRTQmuJNwIoArRa3O2w=",
+        "owner": "witalihirsch",
+        "repo": "Mono-icon-theme",
+        "rev": "5c69fc5fd45721208168751a47778949e4a9362e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "witalihirsch",
+        "repo": "Mono-icon-theme",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1790218706,
@@ -74,6 +90,7 @@
       "inputs": {
         "glimpse": "glimpse",
         "home-manager": "home-manager",
+        "mono-icons": "mono-icons",
         "nixpkgs": "nixpkgs_2"
       }
     }

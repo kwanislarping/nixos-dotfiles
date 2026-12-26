@@ -1,4 +1,4 @@
-{ config, pkgs, ... }: {
+{ config, pkgs, inputs, ... }: {
 	home.username = "kwan";
 	home.homeDirectory = "/home/kwan";
 	home.stateVersion = "26.11";
@@ -18,7 +18,24 @@
 	home.packages = with pkgs; [
 		googlesans-code
 		nerd-fonts.symbols-only
+		adwaita-icon-theme
 	];
+
+	gtk = {
+		enable = true;
+		iconTheme = {
+			name = "MonoIcons";
+			package = pkgs.runCommand "mono-icon-theme" {} ''
+				mkdir -p $out/share/icons
+				cp -r ${inputs.mono-icons}/MonoIcons $out/share/icons/MonoIcons
+			'';
+		};
+	};
+
+	xdg.dataFile."icons/default/index.theme".text = ''
+		[Icon Theme]
+		Inherits=MonoIcons,Adwaita
+	'';
 
 	programs.fish = {
 		enable = true;
