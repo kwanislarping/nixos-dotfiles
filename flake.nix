@@ -7,13 +7,15 @@
 			url = "github:nix-community/home-manager";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
+		glimpse.url = "github:alex-oleshkevich/glimpse";
 	};
 
-	outputs = { nixpkgs, home-manager, ... }: {
+	outputs = { self, nixpkgs, home-manager, glimpse,  ... }: {
 		nixosConfigurations.very-powerful-pc = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			modules = [
 				./configuration.nix
+				glimpse.nixosModules.default
 				home-manager.nixosModules.home-manager
 				{
 					home-manager.useGlobalPkgs = true;

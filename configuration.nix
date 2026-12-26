@@ -58,6 +58,14 @@
 	packages = with pkgs; [];
   };
 
+services.displayManager.ly = {
+	enable = true;
+	settings = {
+		animations = "colormix";
+		clear_password = true;
+	};
+};
+
 programs.fish.enable = true;
 
 programs.neovim = {
@@ -66,6 +74,11 @@ programs.neovim = {
 	vimAlias = true;
 	viAlias = true;
 };
+
+programs.niri.enable = true;
+
+xdg.portal.enable = true;
+security.polkit.enable = true;
 
 swapDevices = [
 	{
@@ -101,7 +114,6 @@ fonts.packages = with pkgs; [
 	dates = "weekly";
 	options = "--delete-older-than 14d";
   };
-
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
