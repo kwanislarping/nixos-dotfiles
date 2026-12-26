@@ -19,6 +19,7 @@
 		googlesans-code
 		nerd-fonts.symbols-only
 		adwaita-icon-theme
+        go-mtpfs
 	];
 
 	gtk = {
@@ -44,8 +45,29 @@
 		'';
         shellAbbrs = {
             l = "less -S";
+            mp = "mkdir -p ~/phone3a && go-mtpfs ~/phone3a &";
+            up = "umount ~/phone3a";
+            spf = "superfile";
+            clr = "clear";
+            ff = "fetch --infinite";
+            nrs = "sudo nixos-rebuild switch --flake ~/nixos-dotfiles#very-powerful-pc";
         };
 	};
+
+    xdg.configFile."glimpse/config.toml".text = ''
+        #:schema /nix/store/bi5da1a1a15g2splhfk3zdbq2dyd84fb-glimpse-0.19.1/share/glimpse/config.schema.json
+        # https://alex-oleshkevich.github.io/glimpse/config/
+        
+        [appearance]
+        blur = true
+        color-scheme = "dark"
+        desktop-color-scheme = "dark"
+    '';
+
+    xdg.configFile."glimpse/panel.toml".text = ''
+        #:schema /nix/store/bi5da1a1a15g2splhfk3zdbq2dyd84fb-glimpse-0.19.1/share/glimpse/config.schema.json
+        # https://alex-oleshkevich.github.io/glimpse/config/
+    '';
 
 	programs.ghostty = {
 		enable = true;
@@ -102,4 +124,8 @@
             vim.api.nvim_set_hl(0, "CursorLineNr", { fg = "#c0caf5", bold = true })
 		'';
 	};
+
+    programs.superfile = {
+        enable = true;
+    };
 }

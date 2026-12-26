@@ -40,7 +40,7 @@
     LC_NUMERIC = "th_TH.UTF-8";
     LC_PAPER = "th_TH.UTF-8";
     LC_TELEPHONE = "th_TH.UTF-8";
-    LC_TIME = "th_TH.UTF-8";
+    LC_TIME = "en_US.UTF-8";
   };
 
   # Configure keymap in X11
@@ -61,7 +61,7 @@
 services.displayManager.ly = {
 	enable = true;
 	settings = {
-		animations = "colormix";
+		animations = "matrix";
 		clear_password = true;
 	};
 };
