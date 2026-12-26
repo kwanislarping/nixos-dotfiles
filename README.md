@@ -2,7 +2,7 @@
 
 My NixOS + Home Manager setup.
 
-![Desktop Screenshot](assets/screenshot.png)
+![Desktop Screenshot](screenshot.png)
 
 ## My lil shi
 - **OS:** NixOS + Home Manager (Flakes)
