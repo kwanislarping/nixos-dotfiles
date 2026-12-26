@@ -99,6 +99,7 @@ swapDevices = [
 	p7zip
 	fetch
 	git
+	android-tools
    ];
 
 fonts.packages = with pkgs; [
