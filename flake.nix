@@ -7,7 +7,10 @@
 			url = "github:nix-community/home-manager";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
-		glimpse.url = "github:alex-oleshkevich/glimpse";
+        glimpse = {
+            url = "github:alex-oleshkevich/glimpse";
+            # inputs.nixpkgs.follows = "nixpkgs";
+        };
 		mono-icons = {
 			url = "github:witalihirsch/Mono-icon-theme";
 			flake = false;
@@ -23,6 +26,7 @@
 				({ pkgs, ... }: {
 					services.glimpse = {
 						enable = true;
+                        # TEMP
 						package = glimpse.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs (old: {
 							buildInputs = (old.buildInputs or [ ]) ++ [ pkgs.libgit2 ];
 						});

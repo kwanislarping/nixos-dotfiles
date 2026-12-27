@@ -34,9 +34,6 @@
     };
 
 	home.packages = with pkgs; [
-		googlesans-code
-        (google-fonts.override { fonts = ["Sarabun"]; })
-		nerd-fonts.symbols-only
 		adwaita-icon-theme
         go-mtpfs
 	];
@@ -67,14 +64,13 @@
             mp = "mkdir -p ~/phone3a && go-mtpfs ~/phone3a &";
             up = "umount ~/phone3a";
             spf = "superfile";
-            clr = "clear";
+            c = "clear";
             ff = "fetch --infinite";
-            nrs = "sudo nixos-rebuild switch --flake ~/nixos-dotfiles#very-powerful-pc";
+            nrs = "nh os switch ~/nixos-dotfiles";
         };
 	};
 
     xdg.configFile."glimpse/config.toml".text = ''
-        #:schema /nix/store/bi5da1a1a15g2splhfk3zdbq2dyd84fb-glimpse-0.19.1/share/glimpse/config.schema.json
         # https://alex-oleshkevich.github.io/glimpse/config/
 
         [appearance]
@@ -176,7 +172,7 @@
 			tokyonight-nvim
 		];
 
-		extraLuaConfig = ''
+		initLua = ''
 			-- Disable line warping
 			vim.opt.wrap = false
             vim.opt.list = true
