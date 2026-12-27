@@ -1,0 +1,6 @@
+{ ... }: {
+    programs.superfile = {
+        enable = true;
+    };
+}
+

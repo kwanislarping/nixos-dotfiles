@@ -1,0 +1,36 @@
+# https://alex-oleshkevich.github.io/glimpse/config/
+
+[appearance]
+blur = true
+color-scheme = "dark"
+desktop-color-scheme = "dark"
+
+[notifications]
+edge = "top-center"
+
+[lock]
+[lock.background]
+blur-radius = 24
+
+[idle]
+enabled = false
+
+[night-light]
+schedule = "off"
+
+[wallpaper]
+image = "/home/kwan/nixos-dotfiles/wallpapers/nix-snowflake.png"
+[wallpaper.backdrop]
+enabled = true
+downscale-factor = 16
+blur-radius = 0
+
+[weather]
+forecast-days = 7
+poll-interval = 600
+provider = "open-meteo"
+
+[screenshot]
+cursor = true
+filename = "%Y-%m-%d-%H-%M-%S.png"
+directory = "/home/kwan/Pictures/Screenshots"

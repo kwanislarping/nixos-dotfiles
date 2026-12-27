@@ -1,0 +1,14 @@
+:root {
+    --gl-panel: #1a1b26;
+    --gl-panel-fg: #c0caf5;
+    --gl-surface: #16161e;
+    --gl-surface-fg: #c0caf5;
+    --gl-accent: #7aa2d7;
+    --gl-accent-fg: #1a1b26;
+    --gl-radius: 0.85rem;
+    --gl-font-family: "Google Sans Code", "Symbols Nerd Font Mono", monospace;
+    --gl-font-family-mono: "Google Sans Code", "Symbols Nerd Font Mono", monospace;
+}
+.notification {
+    --gl-notification-radius: 0.65rem;
+}

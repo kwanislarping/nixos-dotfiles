@@ -1,0 +1,19 @@
+#:schema /nix/store/bi5da1a1a15g2splhfk3zdbq2dyd84fb-glimpse-0.19.1/share/glimpse/config.schema.json
+# https://alex-oleshkevich.github.io/glimpse/config/
+
+[applets.clock]
+label-format = "%H:%M - %d.%m.%Y"
+[applets.weather]
+days = 7
+hours = 6
+
+[[panels]]
+left = ["workspace-name", "pager"]
+right = ["screenshot", "clipboard", "network", "audio", "keyboard", "session"]
+[applets.clipboard]
+show-when-empty = true
+[applets.screenshot]
+extends = "command"
+icon = 'camera-photo-symbolic'
+tooltip-format = "Select a screenshot region"
+on-click = ["glimpse-shot", "--region"]
