@@ -3,6 +3,7 @@
     imports = [
         ./fish.nix
         ./ghostty.nix
+        ./git.nix
         ./superfile
         ./glimpse
         ./nvim
