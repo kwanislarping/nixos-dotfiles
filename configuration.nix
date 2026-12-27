@@ -85,6 +85,7 @@ environment.systemPackages = with pkgs; [
 	fetch
 	git
 	android-tools
+    exiftool
    ];
 
 fonts.packages = with pkgs; [

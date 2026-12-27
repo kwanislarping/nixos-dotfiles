@@ -13,5 +13,13 @@
             ff = "fetch --infinite";
             nrs = "nh os switch ~/nixos-dotfiles";
         };
+        functions.spf = ''
+            set spf_last_dir "$HOME/.local/state/superfile/lastdir"
+            command spf $argv
+            if test - f "$spf_last_dir"
+                source "$spf_last_dir"
+                rm -f -- "$spf_last_dir"
+            end
+        '';
 	};
 }

@@ -3,7 +3,7 @@
     imports = [
         ./fish.nix
         ./ghostty.nix
-        ./superfile.nix
+        ./superfile
         ./glimpse
         ./nvim
     ];
@@ -19,6 +19,11 @@
 		enable = true;
 		createDirectories = true;
 	};
+
+	home.packages = with pkgs; [
+		adwaita-icon-theme
+        go-mtpfs
+	];
 
 	fonts.fontconfig = {
         enable = true;
@@ -41,11 +46,6 @@
             </fontconfig>
         '';
     };
-
-	home.packages = with pkgs; [
-		adwaita-icon-theme
-        go-mtpfs
-	];
 
 	gtk = {
 		enable = true;
