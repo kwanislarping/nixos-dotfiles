@@ -9,6 +9,7 @@
         ./nvim
         ./fuzzel
         ./niri
+        ./firefox
     ];
 
 	home.username = "kwan";
