@@ -15,9 +15,10 @@
 			url = "github:witalihirsch/Mono-icon-theme";
 			flake = false;
 		};
+        nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
 	};
 
-	outputs = { self, nixpkgs, home-manager, glimpse,  ... }@inputs: {
+	outputs = { self, nixpkgs, home-manager, glimpse, nix-flatpak, ... }@inputs: {
 		nixosConfigurations.very-powerful-pc = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			modules = [
@@ -40,6 +41,7 @@
 					home-manager.extraSpecialArgs = { inherit inputs; };
 					home-manager.users.kwan = import ./home;
 				}
+                nix-flatpak.nixosModules.nix-flatpak
 			];
 		};
 	};

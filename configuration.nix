@@ -77,6 +77,13 @@ swapDevices = [
 
 nixpkgs.config.allowUnfree = true;
 
+services.flatpak = {
+    enable = true;
+    packages = [
+    ];
+    uninstallUnmanaged = true;
+};
+
 environment.systemPackages = with pkgs; [
 	wget
 	curl
