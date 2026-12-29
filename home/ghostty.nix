@@ -13,6 +13,8 @@
 			window-padding-y = 12;
 
             mouse-hide-while-typing = true;
+
+            confirm-close-surface = false;
 		};
 	};
 }

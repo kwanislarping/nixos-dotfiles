@@ -7,6 +7,8 @@
         ./superfile
         ./glimpse
         ./nvim
+        ./fuzzel
+        ./niri
     ];
 
 	home.username = "kwan";
