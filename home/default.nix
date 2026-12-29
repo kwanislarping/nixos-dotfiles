@@ -26,6 +26,8 @@
 	home.packages = with pkgs; [
 		adwaita-icon-theme
         go-mtpfs
+        fuzzel
+        (import ./icons.nix { inherit pkgs; })
 	];
 
 	fonts.fontconfig = {
