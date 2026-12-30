@@ -4,6 +4,7 @@
   imports =
     [
       ./hardware-configuration.nix
+      ./gaming.nix
     ];
 
 boot.loader.systemd-boot.enable = true;
@@ -93,6 +94,7 @@ environment.systemPackages = with pkgs; [
 	git
 	android-tools
     exiftool
+    xwayland-satellite
    ];
 
 fonts.packages = with pkgs; [
