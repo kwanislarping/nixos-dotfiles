@@ -32,10 +32,13 @@
       Context.filesystems = [
         "/nix/store:ro"
         "xdg-data/icons:ro"
+        "xdg-config/gtk-3.0:ro"
+        "xdg-config/gtk-4.0:ro"
       ];
       Environment = {
         XCURSOR_THEME = "Simp1e-Tokyo-Night";
         XCURSOR_SIZE = "24";
+        # GTK_THEME = "Tokyonight-Dark";
       };
     };
   };

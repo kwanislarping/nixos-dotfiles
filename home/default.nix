@@ -4,6 +4,7 @@
         ./fish.nix
         ./ghostty.nix
         ./git.nix
+        ./gtk.nix
         ./superfile
         ./glimpse
         ./nvim
