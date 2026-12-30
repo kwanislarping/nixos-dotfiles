@@ -29,6 +29,7 @@
         go-mtpfs
         fuzzel
         (import ./icons.nix { inherit pkgs; })
+        adwsteamgtk
 	];
 
 	fonts.fontconfig = {
