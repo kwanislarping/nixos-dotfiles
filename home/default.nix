@@ -32,6 +32,14 @@
         adwsteamgtk
 	];
 
+    home.pointerCursor = {
+        package = pkgs.simp1e-cursors;
+        name = "Simp1e-Tokyo-Night";
+        size = 24;
+        gtk.enable = true;
+        x11.enable = true;
+    };
+
 	fonts.fontconfig = {
         enable = true;
         defaultFonts = {
