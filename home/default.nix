@@ -31,6 +31,8 @@
         fuzzel
         (import ./icons.nix { inherit pkgs; })
         adwsteamgtk
+        hydralauncher
+        mangohud
 	];
 
     home.pointerCursor = {

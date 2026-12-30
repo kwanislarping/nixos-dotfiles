@@ -39,7 +39,7 @@ services.xserver.xkb = {
 users.users."kwan" = {
 	isNormalUser = true;
 	description = "kwanisyoung";
-	extraGroups = [ "networkmanager" "wheel" ];
+	extraGroups = [ "networkmanager" "wheel" "uinput" ];
 	shell = pkgs.fish;
 };
 
@@ -49,6 +49,13 @@ services.displayManager.ly = {
 		animations = "matrix";
 		clear_password = true;
 	};
+};
+
+services.sunshine = {
+    enable = true;
+    autoStart = true;
+    capSysAdmin = true;
+    openFirewall = true;
 };
 
 programs.fish.enable = true;
