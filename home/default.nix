@@ -33,6 +33,7 @@
 	];
 
     home.pointerCursor = {
+        enable = true;
         package = pkgs.simp1e-cursors;
         name = "Simp1e-Tokyo-Night";
         size = 24;

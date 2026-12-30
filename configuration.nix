@@ -5,6 +5,7 @@
     [
       ./hardware-configuration.nix
       ./gaming.nix
+      ./flatpak.nix
     ];
 
 boot.loader.systemd-boot.enable = true;
@@ -77,13 +78,6 @@ swapDevices = [
 ];
 
 nixpkgs.config.allowUnfree = true;
-
-services.flatpak = {
-    enable = true;
-    packages = [
-    ];
-    uninstallUnmanaged = true;
-};
 
 environment.systemPackages = with pkgs; [
 	wget

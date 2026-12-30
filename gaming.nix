@@ -3,6 +3,9 @@
 {
   programs.steam = {
     enable = true;
+    extraCompatPackages = with pkgs; [
+        proton-ge-bin
+    ];
     remotePlay.openFirewall = true;            # Steam Remote Play
     dedicatedServer.openFirewall = true;       # Source Dedicated Server hosting
     localNetworkGameTransfers.openFirewall = true; # Local network game transfers
