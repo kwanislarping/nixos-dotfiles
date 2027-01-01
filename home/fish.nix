@@ -9,7 +9,7 @@
             mp = "mkdir -p ~/phone3a && go-mtpfs ~/phone3a &";
             up = "umount ~/phone3a";
             c = "clear";
-            ff = "fetch --infinite";
+            ff = "fetch";
             nrs = "nh os switch ~/nixos-dotfiles";
         };
         functions.spf = ''
